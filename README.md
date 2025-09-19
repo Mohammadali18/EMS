@@ -26,7 +26,6 @@ A modern, user-friendly **Employee Management System** (EMS) built using **React
 - **Icons & UI Components:** React Icons, custom cards
 - **Deployment:** Vercel / GitHub Pages (optional)
 
-
 ## 🛠️ Future Enhancements (Optional)
 - ✅ Add persistent storage (Firebase / MongoDB)
 - 🕒 Track attendance or work hours
@@ -37,4 +36,3 @@ A modern, user-friendly **Employee Management System** (EMS) built using **React
 This EMS project was built as a part of a **Workshop Management System** for a Municipal Corporation, helping admins efficiently allocate work and track progress within the workforce.
 
 ---
-
